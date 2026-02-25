@@ -10,10 +10,11 @@ This repository contains **product-level** game design documentation. For **tech
 
 ```
 game-design-docs/
-├── NexusArena/          # Full RTS/MOBA engine
+├── NexusArena/                        # Full RTS/MOBA engine
 │   └── GDD_NexusArena_v3.0.md
-├── LegionMobile/        # Tower defense MVP game
+├── LegionMobile/                      # Tower defense MVP game
 │   └── GDD_LegionMobile_v1.1.md
+├── TECHNICAL_IMPLEMENTATION_PLAN.md   # 8-week engineering plan
 └── README.md
 ```
 
@@ -51,6 +52,21 @@ Legion Mobile is the first game built on Nexus Engine - a single-player tower de
 - Portrait touch UI (4-tab navigation)
 
 **Status**: In Active Development (8-week MVP timeline)
+
+---
+
+### Technical Implementation Plan
+
+**Document**: [TECHNICAL_IMPLEMENTATION_PLAN.md](TECHNICAL_IMPLEMENTATION_PLAN.md)
+
+The 8-week engineering roadmap for implementing Nexus Engine Layer 3-5 and delivering the Legion Mobile MVP. This bridges product requirements (from GDDs) with technical execution.
+
+**Key Sections**:
+- Phase 1 (Weeks 1-3): Engine Critical Path - Layer 3-5 foundation
+- Phase 2 (Weeks 4-7): Legion Mobile MVP - Playable 10-wave game
+- Phase 3 (Week 8): Multi-repo separation - Clean repository structure
+
+**Status**: Active Plan (Updated Feb 2026)
 
 ---
 
